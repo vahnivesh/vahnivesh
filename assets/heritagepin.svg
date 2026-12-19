@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 302" width="512" height="302" font-family="Arial, Helvetica, sans-serif">
+<style>
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-9px)}}
+@keyframes slide{to{transform:translateX(-160px)}}
+@keyframes blink{50%{opacity:.14}}
+@keyframes wave{50%{transform:scaleY(.33)}}
+@keyframes travel{to{stroke-dashoffset:-64}}
+@media (prefers-reduced-motion:no-preference){
+.rotate{animation:turn 22s linear infinite}.reverse{animation:turn 14s linear infinite reverse}
+.float{animation:float 3.2s ease-in-out infinite}.track{animation:slide 1.8s linear infinite}
+.blink{animation:blink 1.6s ease-in-out infinite}.route{animation:travel 2s linear infinite}
+.wave{animation:wave 1.7s ease-in-out infinite}
+}
+</style>
+<clipPath id="frame"><rect x="0" y="0" width="512" height="302" rx="34" fill="white"/></clipPath><g clip-path="url(#frame)"><rect x="0" y="0" width="512" height="302" rx="0" fill="#ffac91"/><text x="32" y="50" fill="#202033" font-size="23" font-weight="600" letter-spacing="0">03</text><g transform="translate(455 48)"><g class=""><circle cx="0" cy="0" r="28" fill="#202033"/><path d="M-9 9 9 -9M-9 -9H9V9" stroke="white" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g><text x="28" y="219" fill="#202033" font-size="59" font-weight="700" letter-spacing="-2">HeritagePin</text><text x="31" y="264" fill="#202033" font-size="25" font-weight="500" letter-spacing="0">People, places and stories</text><g class="route" stroke-dasharray="8 8"><path d="M85 105C129 152 166 47 196 97S316 139 334 91 393 80 389 112" stroke="#202033" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><circle cx="85" cy="105" r="7" fill="#202033"/><circle cx="389" cy="112" r="7" fill="#202033"/><g transform="translate(255 80)"><g class="float"><path d="M0 49C-10 34 -43 6 -43 -16A43 43 0 1 1 43 -16Q43 8 0 49Z" stroke="#202033" stroke-width="2" fill="#202033" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-16" r="18" fill="#ffac91"/></g></g></g></svg>
